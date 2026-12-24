@@ -10,7 +10,8 @@
 - The paper describes the values as measurements of "Sixty-two women with clinically confirmed
   POF and 52 healthy controls" (Abstract, Methods). It does not say Table S7 was generated.
 - The 18 (mean, SD) constants are the paper's Table 2–3 summaries rounded to 1 decimal (gmGUS to
-  an integer). The printed summaries themselves cannot produce the cells, and none of the 18 group
+  an integer), except two means that are 0.1 lower: Bifidobacterium in controls (10.1 for 10.17)
+  and Enterococcus in POF (9.1 for 9.15). The printed summaries themselves cannot produce the cells, and none of the 18 group
   means in Tables 2–3 equals the mean of the Table S7 rows.
 
 **Paper.** Yun Zhang, Jialin Su, Tong Mei, Xiangpeng Xiong, Siming Xin, Shuqin Xie, Xiaoyan Ai.
@@ -161,7 +162,9 @@ for i in range(N_CONTROL):
 - **Distributions.** Every block is a normal distribution. The 18 (mean, SD) pairs are the
   group summaries printed in the paper's Tables 2 and 3 rounded to 1 decimal, and to an integer
   for gmGUS: for example POF Lactobacillus 8.27 ± 0.95 becomes (8.3, 0.9), control gmGUS
-  1742.17 ± 141.65 becomes (1742, 142), control E2 179.13 ± 28.64 becomes (179.1, 28.6).
+  1742.17 ± 141.65 becomes (1742, 142), control E2 179.13 ± 28.64 becomes (179.1, 28.6). Two means
+  do not follow the rule: control Bifidobacterium 10.17 is 10.1 in the recipe and POF Enterococcus
+  9.15 is 9.1.
 - **Stream positions.** One seed, 1,026 consecutive normal draws. Variable by variable in the
   table's column order, the POF block (62 draws) comes before the control block (52 draws):
   Lactobacillus takes draws 0–113, Bifidobacterium 114–227, and so on to E2 at 912–1025. No draw
